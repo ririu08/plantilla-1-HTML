@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desarrollo web</title>
+  <meta name="description" content="Carnicería familiar con la mejor selección de carnes frescas, embutidos artesanales y atención personalizada. Visítanos y comprueba la diferencia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Landing<span>Pages</span></a>
+      <nav class="nav-links">
+        <a href="#especialidades">Ventajas</a>
+        <a href="#nosotros">Sobre mi</a>
+        <!--<a href="#testimonios">Clientes</a>-->
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="#contacto" class="btn btn-primary btn-sm">Visítanos</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text reveal">
+        <span class="eyebrow">DISEÑO Y DESARROLLO WEB EFICAZ</span>
+        <h1><em>Landing pages</em> que convierten visitas en clientes</h1>
+        <p>Creo páginas web a medida para comercios, tiendas y negocios locales. Diseños limpios, rápidos y optimizados para impulsar tus ventas.</p>
+        <div class="hero-cta">
+          <a href="#especialidades" class="btn btn-primary">Ver mis servicios</a>
+          <a href="#contacto" class="btn btn-ghost">Contactar ahora →</a>
+        </div>
+        <!--<div class="hero-stats">
+          <div><strong>+40</strong><span>Años de tradición</span></div>
+          <div><strong>100%</strong><span>Carne de proximidad</span></div>
+          <div><strong>4.9★</strong><span>Valoración media</span></div>
+        </div>-->
+      </div>
+      <div class="hero-visual reveal">
+        <div class="blob"></div>
+        <div class="card-float card-1">✨ Código limpio</div>
+        <div class="card-float card-2">♠️ Diseño moderno</div>
+        <div class="hero-img" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container features-grid">
+      <div class="feature reveal"><div class="icon">1</div><h3>Diseños a medida</h3><p>Páginas web únicas personalizadas 100% a la identidad de tu negocio.</p></div>
+      <div class="feature reveal"><div class="icon">2</div><h3>Optimizado para vender</h3><p>Estructuro cada sección con técnicas de conversión para guiar al usuraio a escribirte o comprar.</p></div>
+      <div class="feature reveal"><div class="icon">3</div><h3>Velocidad ultrarrápida</h3><p>Tu página cargará al instante para retener más visitas.</p></div>
+      <div class="feature reveal"><div class="icon">4</div><h3>Flexibilidad total</h3><p>Tu langind page se adaptará perfectamente a pantallas móviles, tablets y ordenadores, garantizando una experiencia impecable.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="especialidades">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Mis especialidades</span>
+        <h2>Soluciones para tu negocio</h2>
+        <p>Elige un estilo de página para empezar a digitalizar tu marca.</p>
+      </div>
+      <div class="products">
+        <article class="product reveal">
+          <div class="product-img p1"></div>
+          <div class="product-body">
+            <h3>Landing Page de Impacto</h3>
+            <p class="muted">Ideal para lanzar un producto, servicio o campaña publicitaria específica.</p>
+          </div>
+        </article>
+        <article class="product reveal">
+          <div class="product-img p2"></div>
+          <div class="product-body">
+            <h3>Web Corporativa</h3>
+            <p class="muted">Una carta de presentación profesional para tu taller, clínica, restaurante o tienda.</p>
+          </div>
+        </article>
+        <article class="product reveal">
+          <div class="product-img p3"></div>
+          <div class="product-body">
+            <h3>Catálogo Digital</h3>
+            <p class="muted">Muestra tus productos online de forma atractiva para que te contacten directamente.</p>
+          </div>
+        </article>
+        <article class="product reveal">
+          <div class="product-img p4"></div>
+          <div class="product-body">
+            <h3>Rediseño Web</h3>
+            <p class="muted">¿Tienes una página antigua? La transformo en un sitio web moderno y rápido.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="nosotros">
+    <div class="container about-grid">
+      <div class="about-visual reveal"></div>
+      <div class="about-text reveal">
+        <span class="eyebrow">Sobre mi</span>
+        <h2 style="color:var(--border)">Impulsando el comercio local</h2>
+        <p>Ayudo a los negocios de siempre a dar el salto al mundo digital. Creo herramientas web sencillas pero potentes para que tú solo tengas que preocuparte de atender a tus nuevos clientes.</p>
+        <ul class="check">
+          <li>Diseños modernos y atractivos</li>
+          <li>Entrega rápida y garantizada</li>
+          <li>Comunicación clara y sin tecnicismos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- <section class="section testimonials" id="testimonios">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Opiniones</span>
+        <h2>Lo que dicen nuestros clientes</h2>
+      </div>
+      <div class="testi-grid">
+        <blockquote class="reveal"><p>"La mejor carne que he probado en años. El chuletón es espectacular y el trato inmejorable."</p><footer>— Laura M.</footer></blockquote>
+        <blockquote class="reveal"><p>"Siempre que voy me asesoran genial. Saben exactamente qué corte necesito para cada receta."</p><footer>— Diego R.</footer></blockquote>
+        <blockquote class="reveal"><p>"Los embutidos artesanales son brutales. Mi familia nota la diferencia desde que compro aquí."</p><footer>— Sara P.</footer></blockquote>
+      </div>
+    </div>
+  </section>-->
+
+  <section class="cta" id="contacto">
+    <div class="container cta-inner reveal">
+      <h2>¿Hablamos de tu próximo proyecto?</h2>
+      <p>Cuéntame qué necesita tu negocio y te prepararé un presupuesto a medida sin compromiso.</p>
+      <div class="contact-info">
+        <div><strong>📲 Correo</strong><span>ricardomc.work@gmail.com</span></div>
+        <div><strong>📞 Teléfono</strong><span>+64 651 40 85 01</span></div>
+        <div><strong>🕐 Horario</strong><span>Lun–Sáb: 8:00 – 14:00<br> Vie: 8:00 – 14:00 y 17:30 – 20:30</span></div>
+      </div>
+      <!--<form class="newsletter" id="newsletter">
+        <input type="email" required placeholder="tu@email.com" aria-label="Email" />
+        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+      </form>-->
+      <small id="formMsg" class="form-msg"></small>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#" class="logo">Landing<span>Pages</span></a>
+        <p class="muted">© <span id="year"></span> Diseño de landing pages.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#especialidades">Ventajas</a>
+        <a href="#nosotros">Sobre mi</a>
+        <!--<a href="#testimonios">Clientes</a>-->
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
